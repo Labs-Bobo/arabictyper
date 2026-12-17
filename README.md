@@ -19,7 +19,7 @@ The app is a course that starts at the letter alif and assumes you can't read an
 
 Get it from the [App Store](https://apps.apple.com/app/arabictyper/id6740433003) for iPhone and iPad, or from [Google Play](https://play.google.com/store/apps/details?id=com.arabictyper.app) for Android.
 
-Lesson 1 is free. ArabicTyper Pro opens the rest, and you can pay monthly, yearly or once. The store listing shows the price in your country.
+Lesson 1 is free. ArabicTyper Pro opens the rest, and you can pay monthly, yearly or once. US prices and the current lesson count are on the [about page](https://www.arabictyper.com/about). The app shows the price in your country before you pay.
 
 ## Who it suits
 
